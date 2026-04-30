@@ -1,5 +1,5 @@
 export default {
-    theme: '#D82FB1',
+    theme: '#e0194e',
     loader: '#BB1DD8',
     lighPink:'#FA2DFAC6',
     gray:"#707070",
@@ -17,8 +17,12 @@ export default {
     blackOpacity80: 'rgba(0,0,0,0.8)',
     blackOpacity90: 'rgba(0,0,0,0.9)',
 
-    white: '#FFFFFFFF',
+    white: '#FFFFFF',
     whiteOpacity50: 'rgba(255, 255, 255, 0.5)',
     whiteOpacity70: 'rgba(255, 255, 255, 0.7)',
+    primaryBlack: '#1c1c1c',
+    linkBlue: '#4da6ff',
+    btnRed: '#ff3b30',
+    green: '#4CAF50'
  
 }

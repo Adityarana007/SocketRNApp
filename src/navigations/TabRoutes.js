@@ -21,8 +21,9 @@ const TabRoutes = (props) => {
                 headerShown: false,
                 style: styles.customBottomtabsStyle,
                 tabBarActiveTintColor: colors.theme,
-                tabBarInactiveTintColor: 'gray',
+                tabBarInactiveTintColor: colors.blackOpacity50,
                 tabBarStyle:{backgroundColor: colors.gray},
+                
                 // tabBarShowLabel: false
             }}
 

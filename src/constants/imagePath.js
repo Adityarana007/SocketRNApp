@@ -11,6 +11,8 @@ export default {
     notificationInActiveIcon: require('../assets/images/notification.png'),
     profileActiveIcon: require('../assets/images/profile.png'),
     profileInActiveIcon: require('../assets/images/profile.png'),
-  
+    googleIcon: require('../assets/images/google.png'),
+    facebookIcon: require('../assets/images/facebook.png'),
+    appleIcon: require('../assets/images/apple.png')
   };
   
