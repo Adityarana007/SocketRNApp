@@ -5,7 +5,7 @@
  * @format
  */
 
-import Routes from './src/navigations/Route';
+import Routes from './src/navigations/Routes';
 
 function App() {
   return (
