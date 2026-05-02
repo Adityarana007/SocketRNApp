@@ -21,8 +21,10 @@ export default {
     whiteOpacity50: 'rgba(255, 255, 255, 0.5)',
     whiteOpacity70: 'rgba(255, 255, 255, 0.7)',
     primaryBlack: '#1c1c1c',
+    secondaryBlack: "#3a3a3a",
     linkBlue: '#4da6ff',
     btnRed: '#ff3b30',
     green: '#4CAF50'
+
  
 }

@@ -6,14 +6,13 @@ import { moderateScale, moderateScaleVertical, textScale } from '../../styles/re
 export const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1c1c1c',
+    // backgroundColor: '#1c1c1c',
     alignItems: 'center',
-    justifyContent: 'center',
+    // justifyContent: 'center',
     paddingHorizontal: 20,
   },
   upperContainer: {
-    flex: 0.3,
-    marginBottom: 100,
+    marginTop: 80
   },
   logoContainer: {
     alignItems: 'center',
@@ -48,7 +47,8 @@ export const styles = StyleSheet.create({
     color: '#aaa',
     fontSize: textScale(12),
     textAlign: 'center',
-    marginBottom: 20,
+    marginBottom: moderateScaleVertical(20),
+    marginTop: moderateScaleVertical(40)
   },
 
   link: {
@@ -102,4 +102,44 @@ export const styles = StyleSheet.create({
     width: moderateScale(20),
     marginRight: 10,
   },
+  langStyle: {
+    fontSize: textScale(16), fontFamily: fonts.SEMI_BOLD
+  },
+  languageTextHeading: {
+    fontSize: textScale(18),
+    fontFamily: fonts.SEMI_BOLD,
+    marginBottom: moderateScaleVertical(16)
+  },
+  languageText: {
+    fontSize: textScale(14),
+    fontFamily: fonts.SEMI_BOLD,
+    marginVertical: moderateScaleVertical(8)
+  },
+  checkedStyle: {
+    height: 16,
+    width: 16
+  },
+  flexRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between'
+  },
+  themeTextHeading: {
+    fontSize: textScale(18),
+    marginTop: moderateScaleVertical(8),
+    fontFamily: fonts.SEMI_BOLD,
+    marginBottom: moderateScaleVertical(16)
+  },
+  themeView: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  switchView: {
+    marginHorizontal: moderateScale(16)
+  },
+  themeText: {
+    fontSize: textScale(14),
+    fontFamily: fonts.MEDIUM,
+    color: colors.primaryBlack
+  }
 });

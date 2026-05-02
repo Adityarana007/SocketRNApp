@@ -10,8 +10,12 @@ import Header from '../../components/Header'
 import AppTextInput from '../../components/AppTextInput'
 import { styles } from './styles'
 import { Spacer } from '../../components/Spacer'
+import colors from '../../styles/colors'
+import { useSelector } from 'react-redux'
 
 const Signup = ({ navigation }: any) => {
+  const isDarkTheme = useSelector(state => state.appSettings?.isDark);
+  // const isDarkTheme = false;
   return (
     <WrapperContainer>
       <View style={styles.container}>
@@ -20,7 +24,7 @@ const Signup = ({ navigation }: any) => {
         <Header
           onLeftHeaderPress={() => navigation.goBack()}
         />
-        <Text style={styles.title}>Welcome back!</Text>
+        <Text style={{...styles.title, color: isDarkTheme ? colors.white : colors.primaryBlack }}>Welcome back!</Text>
         <Text style={styles.subtitle}>
           We are happy to see. You can login to continue.
         </Text>

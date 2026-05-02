@@ -13,6 +13,7 @@ export default {
     profileInActiveIcon: require('../assets/images/profile.png'),
     googleIcon: require('../assets/images/google.png'),
     facebookIcon: require('../assets/images/facebook.png'),
-    appleIcon: require('../assets/images/apple.png')
+    appleIcon: require('../assets/images/apple.png'),
+    checked: require('../assets/images/checked.png'),
   };
   

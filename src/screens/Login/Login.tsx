@@ -6,10 +6,15 @@ import AppTextInput from '../../components/AppTextInput';
 import { styles } from './styles';
 import store from '../../redux/store';
 import { saveUserData } from '../../redux/reducers/auth';
+import { useSelector } from 'react-redux';
+import colors from '../../styles/colors';
 
 const { dispatch } = store;
 
 const LoginScreen = ({ navigation }: any) => {
+    const isDarkTheme = useSelector(state => state.appSettings?.isDark);
+  // const isDarkTheme = false;
+
   const onPressLogin = () => {
     dispatch(saveUserData({ isLogin: true }));
   };
@@ -19,7 +24,7 @@ const LoginScreen = ({ navigation }: any) => {
         {/* Header */}
         <Header />
 
-        <Text style={styles.title}>Welcome back!</Text>
+        <Text style={{...styles.title, color: isDarkTheme ? colors.white : colors.primaryBlack }}>Welcome back!</Text>
         <Text style={styles.subtitle}>
           We are happy to see. You can login to continue.
         </Text>
